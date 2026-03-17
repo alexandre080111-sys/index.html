@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartDrop • Gadgets Maison Intelligente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { font-family: system-ui; }
+        .product-card { transition: all 0.3s; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- HEADER -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-indigo-600">SmartDrop</h1>
+            <nav class="flex gap-6 text-gray-700">
+                <a href="#produits" class="hover:text-indigo-600">Produits</a>
+                <a href="#livraison" class="hover:text-indigo-600">Livraison</a>
+                <a href="#contact" class="hover:text-indigo-600">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-5xl font-bold mb-4">Gadgets Maison Intelligente à petits prix</h2>
+            <p class="text-xl mb-8">Livraison directe • Paiement sécurisé PayPal • Sans stock !</p>
+            <a href="#produits" class="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100">Voir les produits 🔥</a>
+        </div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section id="produits" class="max-w-6xl mx-auto px-4 py-16">
+        <h2 class="text-4xl font-bold text-center mb-12">Nos best-sellers 2026</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Produit 1 -->
+            <div class="product-card bg-white rounded-2xl overflow-hidden shadow">
+                <img src="https://picsum.photos/id/1015/600/400" alt="Lampe LED WiFi" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Lampe LED Intelligente WiFi</h3>
+                    <p class="text-gray-600 text-sm mb-4">Commande par téléphone • 16 millions de couleurs • Alexa & Google</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-3xl font-bold text-green-600">29€</span>
+                        <a href="https://paypal.me/TONPSEUDO/29" target="_blank" 
+                           class="bg-green-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-green-700">
+                            Acheter maintenant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produit 2 -->
+            <div class="product-card bg-white rounded-2xl overflow-hidden shadow">
+                <img src="https://picsum.photos/id/201/600/400" alt="Prise intelligente" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Prise Connectée WiFi</h3>
+                    <p class="text-gray-600 text-sm mb-4">Programmation horaire • Contrôle à distance • Économie énergie</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-3xl font-bold text-green-600">19€</span>
+                        <a href="https://paypal.me/TONPSEUDO/19" target="_blank" 
+                           class="bg-green-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-green-700">
+                            Acheter maintenant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produit 3 -->
+            <div class="product-card bg-white rounded-2xl overflow-hidden shadow">
+                <img src="https://picsum.photos/id/29/600/400" alt="Caméra WiFi" class="w-full h-64 object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Caméra Surveillance Intérieure</h3>
+                    <p class="text-gray-600 text-sm mb-4">Vision nocturne • Détection mouvement • Application gratuite</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-3xl font-bold text-green-600">35€</span>
+                        <a href="https://paypal.me/TONPSEUDO/35" target="_blank" 
+                           class="bg-green-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-green-700">
+                            Acheter maintenant
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ajoute les 2 autres produits ici (je te donne le modèle plus bas) -->
+        </div>
+    </section>
+
+    <!-- LIVRAISON -->
+    <section id="livraison" class="bg-white py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-2xl font-bold mb-4">Livraison gratuite en 7-15 jours</h3>
+            <p class="text-gray-600">Dropshipping direct depuis le fournisseur • Suivi Colissimo possible sur demande</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p>SmartDrop © 2026 - Site dropshipping 100% gratuit</p>
+            <p class="text-sm mt-2">Paiements sécurisés PayPal • Questions ? Contacte-moi via Instagram @tonpseudo</p>
+        </div>
+    </footer>
+</body>
+</html>
